@@ -40,7 +40,7 @@ dependencies:
 - jupyterhub =5.2.1
 - lammps =2024.08.29=*openmpi*
 - landau =1.16.0
-- langchain =1.6.0
+- langchain =1.7.0
 - langchain-anthropic =1.9.1
 - langchain-openai =1.8.10
 - lxml =5.4.0
