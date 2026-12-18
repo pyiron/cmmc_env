@@ -42,7 +42,7 @@ dependencies:
 - landau =1.16.0
 - langchain =1.6.0
 - langchain-anthropic =1.9.1
-- langchain-openai =1.8.9
+- langchain-openai =1.8.10
 - lxml =5.4.0
 - mamba =2.3.2
 - matplotlib-base =3.10.9
