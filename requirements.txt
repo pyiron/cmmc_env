@@ -9,7 +9,7 @@ custodian==2026.10.11
 dynaphopy==1.19.0
 duckdb==2.0.1
 executorlib==1.9.2
-gpaw==25.7.0
+gpaw==26.11.0
 grayskull==3.2.0
 gunicorn==27.0.1
 h5io==0.2.5
